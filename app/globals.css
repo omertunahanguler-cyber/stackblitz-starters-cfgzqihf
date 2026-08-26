@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-base: #0a0a1a;
+}
+
+html,
+body {
+  background: var(--bg-base);
+  color: #ffffff;
+}
+
+body {
+  background-image:
+    radial-gradient(ellipse 80% 60% at 50% -10%, rgba(99, 71, 217, 0.25), transparent 60%),
+    radial-gradient(ellipse 70% 50% at 100% 100%, rgba(14, 116, 144, 0.18), transparent 60%),
+    radial-gradient(ellipse 60% 50% at 0% 80%, rgba(202, 138, 4, 0.10), transparent 60%);
+  background-attachment: fixed;
+  min-height: 100vh;
+}
